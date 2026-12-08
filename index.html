@@ -110,6 +110,16 @@ main,footer{position:relative;z-index:2}
 .gcard figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font:italic 400 22px/1.2 var(--serif)}
 .gcard figcaption span{font:500 11px/2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-style:normal}
 .gallery .lanterns{position:absolute;inset:0;pointer-events:none;z-index:2}
+.gallery .head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.gallery .head p{margin:12px 0 0;max-width:520px;font:300 16px/1.6 var(--sans);color:var(--muted)}
+.gallery .count{font:300 15px/1 var(--sans);letter-spacing:.16em;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.gallery .count b{font:italic 400 44px/1 var(--serif);color:var(--accent);letter-spacing:0;margin-right:6px}
+.gcard .ph{transition:transform 1s var(--ease),filter 1s var(--ease),box-shadow 1s var(--ease)}
+@media (min-width:761px){.gallery .gcard:not(.focus) .ph{transform:scale(.94);filter:saturate(.75) brightness(.85)}}
+.gcard .tagline{position:absolute;left:14px;top:14px;z-index:2;font:500 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#fff;padding:7px 10px;border-radius:999px;background:rgba(10,14,20,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.gcard .tagline.nt{background:rgba(227,167,47,.85);color:#101820}
+.star{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 6px rgba(255,255,255,.8);animation:twinkle ease-in-out infinite;opacity:.2}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
 @media (max-width:760px){
   .gallery{height:auto;padding:30px 0 70px}.gallery .pin{position:relative;height:auto}
   .gallery .track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;transform:none!important;padding-bottom:6px}
@@ -407,6 +417,20 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
       <div class="box rv"><span class="lbl">Backup train</span>If Sapt Kranti is full: <b>12572 Humsafar Express</b>, Anand Vihar 20:00 → Gorakhpur 09:15 (runs Thursdays). Same day, later arrival. You'd still reach Bandipur by about 18:30, in time for Christmas dinner.</div>
     </div>
   </div></div>
+  <div class="gallery" id="g-journey" data-mood="railnight" data-fx="lanterns" data-hud="Day 01 · Delhi to the border">
+    <div class="pin">
+      <div class="lanterns" aria-hidden="true"></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">The way out · 24 – 25 Dec</div><h3 class="rv" style="--i:1">Station lights, <i>chai</i> &amp; the border</h3><p class="rv" style="--i:2">A night train across Uttar Pradesh, fog over the Terai at dawn, and the first busy streets of Nepal.</p></div><div class="count rv"><b>01</b>/ 06</div></div>
+      <div class="track">
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-journey-out-1-anand-vihar-night.jpg" alt="Crowds outside the lit Anand Vihar Terminal in Delhi at night" loading="lazy" width="1800" height="1350"></div><figcaption>Departure night, Anand Vihar <span>Night train</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Indian Railways</span><img src="img/g-journey-out-2-sleeper-class.jpg" alt="Platform vendor with a snack cart beside a blue Indian Railways coach" loading="lazy" width="1800" height="1350"></div><figcaption>All aboard <span>Indian Railways</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Chai stall</span><img src="img/g-journey-out-3-chai-stall.jpg" alt="Aluminium chai kettles on a roadside tea stall in India as a vendor pours" loading="lazy" width="1800" height="1200"></div><figcaption>Chai on the way <span>Chai stall</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Terai morning</span><img src="img/g-journey-out-4-terai-fog.jpg" alt="Misty winter morning over fields and a farmhouse in Nepal&#x27;s Terai" loading="lazy" width="1800" height="1350"></div><figcaption>Fog over the Terai <span>Terai morning</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Border</span><img src="img/g-journey-out-5-sonauli-border.jpg" alt="People and motorbikes passing under the gate at the Sonauli–Belahiya border" loading="lazy" width="1800" height="1405"></div><figcaption>Crossing at Sonauli <span>Border</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Street life</span><img src="img/g-journey-out-6-bhairahawa-street.jpg" alt="Busy Bhairahawa street with scooters, tempos and shops" loading="lazy" width="1800" height="1200"></div><figcaption>First streets of Nepal <span>Street life</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ═════════ DAY 2 ═════════ -->
@@ -441,10 +465,24 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
       <div class="box rv"><span class="lbl">If the fog wins</span>Even if you cross the border as late as 12:00, you'll reach Bandipur around 18:30, still in time for Christmas dinner.</div>
     </div>
   </div></div>
-  <div class="gallery" id="bandipur">
+  <div class="gallery" id="g-narayangarh" data-hud="Day 02 · Narayangarh &amp; the rivers">
     <div class="pin">
       <div class="lanterns" aria-hidden="true"></div>
-      <div class="head"><div class="lbl rv" style="color:var(--accent)">Christmas night · Bandipur</div><h3 class="rv" style="--i:1">A town of <i>brick, lanterns</i> &amp; stars</h3></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">On the road · Narayangarh &amp; Chitwan</div><h3 class="rv" style="--i:1">Rivers, highways &amp; <i>Pooja's</i> country</h3><p class="rv" style="--i:2">Painted trucks on the Prithvi Highway, turquoise confluences, and sunset at the Narayani bridge where Pooja joins.</p></div><div class="count rv"><b>01</b>/ 06</div></div>
+      <div class="track">
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Mugling gorge</span><img src="img/g-narayangarh-1-mugling-confluence.jpg" alt="Turquoise Trishuli and Marsyangdi rivers joining in a wooded gorge at Mugling" loading="lazy" width="1800" height="1350"></div><figcaption>Where two rivers meet <span>Mugling gorge</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Highway life</span><img src="img/g-narayangarh-2-prithvi-highway.jpg" alt="Painted trucks on the Prithvi Highway, young men riding on a roof" loading="lazy" width="1800" height="1118"></div><figcaption>Life on the highway <span>Highway life</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Sacred confluence</span><img src="img/g-narayangarh-3-devghat.jpg" alt="Aerial view of Devghat&#x27;s temples where the Kali Gandaki and Trishuli meet near Narayangarh" loading="lazy" width="1800" height="1200"></div><figcaption>Devghat from above <span>Sacred confluence</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Chitwan</span><img src="img/g-narayangarh-4-elephant-bath.jpg" alt="An elephant spraying water in the river at Chitwan National Park" loading="lazy" width="1800" height="1143"></div><figcaption>Splash time in Chitwan <span>Chitwan</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">River sunset</span><img src="img/g-narayangarh-5-narayani-bridge-sunset.jpg" alt="People on the Narayani riverbank at sunset, the long bridge silhouetted behind" loading="lazy" width="1800" height="993"></div><figcaption>Sunset at Narayani Bridge <span>River sunset</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-narayangarh-6-tharu-dance-night.jpg" alt="Tharu men in pink and white costumes doing a stick dance at night in Sauraha, Chitwan" loading="lazy" width="1800" height="1192"></div><figcaption>Tharu stick dance <span>Culture night</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="gallery" id="bandipur" data-fx="lanterns">
+    <div class="pin">
+      <div class="lanterns" aria-hidden="true"></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">Christmas night · Bandipur</div><h3 class="rv" style="--i:1">A town of <i>brick, lanterns</i> &amp; stars</h3></div><div class="count rv"><b>01</b>/ 06</div></div>
       <div class="track">
         <figure class="gcard"><div class="ph"><img src="img/bandipur-bazaar.jpg" alt="Bandipur's flower-lined bazaar street with carved wooden balconies" loading="lazy" width="1800" height="1350"></div><figcaption>The bazaar <span>No cars</span></figcaption></figure>
         <figure class="gcard wide"><div class="ph"><img src="img/bandipur-square.jpg" alt="Bindyabasini temple square with Newar brick houses" loading="lazy" width="1800" height="1124"></div><figcaption>Bindyabasini square <span>Newar brick</span></figcaption></figure>
@@ -516,6 +554,20 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
       <div class="tl rv"><div class="tm">18:30</div><div><div class="ev">Dinner and a 04:15 wake-up briefing</div><div class="nt">Garlic soup is a trail tradition at altitude. Fill a bottle with hot water for your sleeping bag. Asleep by 20:00.</div></div></div>
     </div>
   </div></div>
+  <div class="gallery" id="g-mardi" data-mood="starnight" data-fx="stars" data-hud="The Mardi Himal trail">
+    <div class="pin">
+      <div class="lanterns" aria-hidden="true"></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">On the trail · 26 – 28 Dec</div><h3 class="rv" style="--i:1">Teahouses, ridges &amp; a sky full of <i>stars</i></h3><p class="rv" style="--i:2">From the oak and rhododendron of Forest Camp to a ridge above the clouds, and nights when the Milky Way hangs over Annapurna.</p></div><div class="count rv"><b>01</b>/ 06</div></div>
+      <div class="track">
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Teahouse</span><img src="img/g-mardi-1-forest-camp.jpg" alt="Stone teahouse at Forest Camp in early sun, marigolds out front and prayer flags on the eaves" loading="lazy" width="1800" height="1350"></div><figcaption>Morning at Forest Camp <span>Teahouse</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">On the trail</span><img src="img/g-mardi-2-low-camp-trail.jpg" alt="Trekker leading pack horses up a snowy trail near Mardi Low Camp, Machhapuchhre ahead" loading="lazy" width="1800" height="1351"></div><figcaption>Snow trail above Low Camp <span>On the trail</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Machhapuchhre</span><img src="img/g-mardi-3-machhapuchhre.jpg" alt="Close-up of Machhapuchhre&#x27;s sharp summit in warm light" loading="lazy" width="1800" height="1200"></div><figcaption>The Fishtail up close <span>Machhapuchhre</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Sea of clouds</span><img src="img/g-mardi-4-above-clouds.jpg" alt="Trekker on a grassy ridge near Mardi High Camp looking over a sea of clouds" loading="lazy" width="1800" height="1200"></div><figcaption>Above the clouds <span>Sea of clouds</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Camp life</span><img src="img/g-mardi-5-high-camp-dusk.jpg" alt="Trekkers at an outdoor table at Mardi High Camp in evening light" loading="lazy" width="1800" height="1200"></div><figcaption>Evening at High Camp <span>Camp life</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-mardi-6-milky-way.jpg" alt="The Milky Way arching over the snowy Annapurna range at night" loading="lazy" width="1800" height="1140"></div><figcaption>Milky Way over Annapurna <span>Starry night</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ═════════ DAY 5 ═════════ -->
@@ -551,6 +603,20 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
       <div class="box rv"><span class="lbl">Plan B on the mountain</span>If anyone has a headache or nausea, or the group is moving slowly, skip the Upper Viewpoint and watch sunrise from the lower viewpoint just above High Camp. It's still spectacular, and it saves about 2.5 hours.</div>
     </div>
   </div></div>
+  <div class="gallery" id="g-pokhara" data-mood="lakenight" data-fx="lanterns" data-hud="Day 05 · Pokhara Lakeside">
+    <div class="pin">
+      <div class="lanterns" aria-hidden="true"></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">Celebration night · Pokhara</div><h3 class="rv" style="--i:1">Lakeside, from <i>golden hour</i> to fairy lights</h3><p class="rv" style="--i:2">Painted boats, paragliders over Phewa, and late-December Lakeside strung with lights for the street festival.</p></div><div class="count rv"><b>01</b>/ 06</div></div>
+      <div class="track">
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Phewa Lake</span><img src="img/g-pokhara-1-phewa-boats.jpg" alt="Rows of brightly painted wooden boats on the shore of Phewa Lake" loading="lazy" width="1800" height="1112"></div><figcaption>Painted boats of Phewa <span>Phewa Lake</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Tal Barahi</span><img src="img/g-pokhara-2-tal-barahi.jpg" alt="Tal Barahi temple island in blue Phewa Lake, ringed by rowing boats" loading="lazy" width="1800" height="1105"></div><figcaption>Island temple, Tal Barahi <span>Tal Barahi</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Paragliding</span><img src="img/g-pokhara-3-paraglider.jpg" alt="Yellow paraglider against a clear blue sky above Pokhara" loading="lazy" width="1800" height="1196"></div><figcaption>Floating over Phewa <span>Paragliding</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Lake sunset</span><img src="img/g-pokhara-4-phewa-sunset.jpg" alt="Sun setting behind the hills over Phewa Lake, moored boats in silhouette" loading="lazy" width="1800" height="1350"></div><figcaption>Golden hour on Phewa <span>Lake sunset</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-pokhara-5-lakeside-night.jpg" alt="Painted boats on Phewa Lake at night with Lakeside lights reflected in the water" loading="lazy" width="1800" height="1350"></div><figcaption>Lakeside after dark <span>Lake lights</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-pokhara-6-street-festival.jpg" alt="Crowds on Lakeside&#x27;s street at night under prayer flags and fairy lights at the Pokhara Street Festival" loading="lazy" width="1800" height="1212"></div><figcaption>Street festival nights <span>Street festival</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ═════════ DAY 6 ═════════ -->
@@ -583,6 +649,20 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
       <div class="tl rv"><div class="tm">Wed 30</div><div><div class="ev">Home in Greater Noida by mid-morning</div></div></div>
     </div>
   </div></div>
+  <div class="gallery" id="g-homeward" data-mood="railnight" data-fx="lanterns" data-hud="Day 06 · The long way home">
+    <div class="pin">
+      <div class="lanterns" aria-hidden="true"></div>
+      <div class="head"><div><div class="lbl rv" style="color:var(--accent)">The way home · 29 – 30 Dec</div><h3 class="rv" style="--i:1">Last light, fair lights &amp; the <i>night train</i></h3><p class="rv" style="--i:2">Down the Trishuli, across the plains as Butwal lights up, and one more night on the rails.</p></div><div class="count rv"><b>01</b>/ 06</div></div>
+      <div class="track">
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Prithvi Highway</span><img src="img/g-homeward-1-mugling-bridge.jpg" alt="Steel suspension bridge over the green Trishuli at Mugling" loading="lazy" width="1800" height="1350"></div><figcaption>Over the Trishuli at Mugling <span>Prithvi Highway</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">City at dusk</span><img src="img/g-homeward-2-butwal-dusk.jpg" alt="Butwal&#x27;s city lights spread across the valley under a pastel evening sky" loading="lazy" width="1800" height="1200"></div><figcaption>Butwal lights up <span>City at dusk</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Border town</span><img src="img/g-homeward-3-bhairahawa-sunset.jpg" alt="Hazy sunset over a Bhairahawa street, motorbikes and shops in silhouette" loading="lazy" width="1800" height="1200"></div><figcaption>Last light at the border <span>Border town</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline">Window seat</span><img src="img/g-homeward-4-train-window.jpg" alt="View from an Indian train window of the track curving past scrubland" loading="lazy" width="1800" height="1350"></div><figcaption>Rails running home <span>Window seat</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-homeward-5-gorakhpur-fair-night.jpg" alt="Gorakhnath Temple fair in Gorakhpur at night, a lit Ferris wheel glowing" loading="lazy" width="1800" height="1350"></div><figcaption>Gorakhpur fair glow <span>Night fair</span></figcaption></figure>
+        <figure class="gcard wide"><div class="ph"><span class="tagline nt">After dark</span><img src="img/g-homeward-6-night-train.jpg" alt="Train headlight cutting through fog at a dim Indian railway platform at night" loading="lazy" width="1800" height="1140"></div><figcaption>The night train arrives <span>Night train</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ═════════ TRAIL ═════════ -->
@@ -711,8 +791,13 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
     High Camp by Aasish Shah (CC BY-SA 4.0) · Annapurna South by Timothy A. Gonsalves (CC BY-SA 4.0) · Phewa Lake by Iamavinashk (CC BY-SA 4.0) ·
     Mardi Himal panorama by Nrik Kiran (CC BY-SA 4.0) · snowy trail by Umes4ever (CC BY-SA 4.0) · Hiunchuli by Dibesh Man Singh Shrestha (CC BY-SA 4.0) ·
     Bandipur bazaar by Rajiv Timalsina (CC BY-SA 3.0) · Balabazar by Maesi64 (CC0) · Bindyabasini square and Ganesh shrine by Rajesh Dhungana (CC BY-SA 4.0) ·
-    Bandipur night sky by Carlos Adampol Galindo (CC BY-SA 2.0) · dawn from Bandipur by Rajivkilanashrestha (CC BY-SA 4.0).
-    Licences: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    Bandipur night sky by Carlos Adampol Galindo (CC BY-SA 2.0) · dawn from Bandipur by Rajivkilanashrestha (CC BY-SA 4.0) ·
+    Anand Vihar by Shadabgdg · Terai fog by Gaurav Dhwaj Khadka · Sonauli gate by Sanu N · Bhairahawa by Bijay Chaurasia · sunset street by Alexey Komarov · Mugling confluence by Sundar1 (CC BY-SA 3.0) ·
+    Devghat by Prakash Gopali85 · Chitwan elephant by PRRanjit · Narayani sunset by Kandelvijaya · Tharu dance by Pratap Baniya · Tal Barahi by Rajesh Dhungana · Phewa sunset by Surendra.chitrakar ·
+    Phewa at night by Saddam19 · street festival by Bhupendra Shrestha · Forest Camp by Binayaksha Sharma · Low Camp by Nabin K. Sapkota · Machhapuchhre by Nrik kiran · High Camp by Mohan K. Duwal and Dipeshakya ·
+    Milky Way by Shedeur · Mugling bridge by Rdhungana · Butwal by Mithunkunwar9 · train window by Urmi Angne · Gorakhnath fair by Atiti Singh (all CC BY-SA 4.0 unless noted) ·
+    Sleeper coach by Pastor Sam (CC BY 3.0) · chai kettles by Jorge Royan (CC BY-SA 3.0) · Phewa boats by Debarshi Ray (CC BY-SA 2.0) · paraglider by Kamalbeloved (CC BY-SA 3.0) · Sealdah night train by Apurv013 (CC0).
+    Licences: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
   </div>
 </footer>
 
@@ -734,6 +819,9 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
     summit:  {bg:'#14111E',ink:'#F7EFE8',muted:'#BBAFC0',accent:'#F0B44A',line:'#2F2839',glow:'rgba(240,140,90,.26)',glow2:'rgba(130,90,200,.18)',dark:1},
     dusk:    {bg:'#F5ECE3',ink:'#2A1E1A',muted:'#6B5A52',accent:'#984E1B',line:'#E6D6C9',glow:'rgba(235,150,100,.28)',glow2:'rgba(227,167,47,.14)',dark:0},
     trail:   {bg:'#101820',ink:'#F3F4F1',muted:'#A9B6C0',accent:'#E3A72F',line:'#2A3946',glow:'rgba(120,160,200,.16)',glow2:'rgba(227,167,47,.10)',dark:1},
+    railnight:{bg:'#0D1222',ink:'#EEF1F6',muted:'#9DA8C0',accent:'#E3A72F',line:'#232B45',glow:'rgba(227,167,47,.16)',glow2:'rgba(80,100,200,.22)',dark:1},
+    lakenight:{bg:'#0C1420',ink:'#F3EEE6',muted:'#A8B3BE',accent:'#F0B44A',line:'#22303F',glow:'rgba(240,160,80,.22)',glow2:'rgba(60,140,200,.20)',dark:1},
+    starnight:{bg:'#080C16',ink:'#EEF2F7',muted:'#98A6B8',accent:'#BFD4F0',line:'#1C2536',glow:'rgba(120,150,220,.20)',glow2:'rgba(180,120,220,.12)',dark:1},
     glacier: {bg:'#EDF1F3',ink:'#14202B',muted:'#55616B',accent:'#8A5400',line:'#D3DADE',glow:'rgba(160,200,225,.45)',glow2:'rgba(227,167,47,.08)',dark:0}
   };
   let darkMood = 1, current = '';
@@ -834,19 +922,30 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
   }
 
   /* ── Bandipur gallery: vertical scroll moves the strip sideways ── */
-  const gal=document.getElementById('bandipur'), gTrack=gal.querySelector('.track'), gImgs=[...gal.querySelectorAll('.gcard img')];
+  const gals=[...document.querySelectorAll('.gallery')].map(g=>({g,track:g.querySelector('.track'),imgs:[...g.querySelectorAll('.gcard img')],cards:[...g.querySelectorAll('.gcard')],count:g.querySelector('.count b')}));
+  const desktopGal=()=>innerWidth>760&&!reduce;
+  function sizeGalleries(){ gals.forEach(o=>{ o.g.style.height = desktopGal() ? (innerHeight + Math.max(0,o.track.scrollWidth-innerWidth)) + 'px' : ''; }); }
   function updGallery(){
-    if(innerWidth<=760||reduce){gTrack.style.transform='';return;}
-    const r=gal.getBoundingClientRect(); const span=r.height-innerHeight;
-    const p=Math.max(0,Math.min(1,-r.top/span)); const max=gTrack.scrollWidth-innerWidth;
-    gTrack.style.transform=`translate3d(${(-p*max).toFixed(1)}px,0,0)`;
-    gImgs.forEach(img=>{const b=img.parentElement.getBoundingClientRect();const c=(b.left+b.width/2-innerWidth/2)/innerWidth;img.style.transform=`translate3d(${(c*-6).toFixed(2)}%,0,0)`;});
+    gals.forEach(o=>{
+      const r=o.g.getBoundingClientRect(); if(r.bottom<-50||r.top>innerHeight+50) return;
+      if(desktopGal()){
+        const span=Math.max(1,r.height-innerHeight); const p=Math.max(0,Math.min(1,-r.top/span)); const max=o.track.scrollWidth-innerWidth;
+        o.track.style.transform=`translate3d(${(-p*max).toFixed(1)}px,0,0)`;
+      } else o.track.style.transform='';
+      let best=0,bd=1e9;
+      o.imgs.forEach((img,i)=>{const b=img.parentElement.getBoundingClientRect();const c=(b.left+b.width/2-innerWidth/2)/innerWidth;
+        if(desktopGal()) img.style.transform=`translate3d(${(c*-6).toFixed(2)}%,0,0)`; if(Math.abs(c)<bd){bd=Math.abs(c);best=i;}});
+      if(o.count) o.count.textContent=String(best+1).padStart(2,'0');
+      o.cards.forEach((c,i)=>c.classList.toggle('focus',i===best));
+    });
   }
-  // drifting lantern glows in the gallery
-  const lw=gal.querySelector('.lanterns');
-  if(!reduce) for(let i=0;i<16;i++){const s=document.createElement('span');s.className='lantern';const z=4+Math.random()*10;
-    Object.assign(s.style,{width:z+'px',height:z+'px',left:Math.random()*100+'%',bottom:(-5-Math.random()*10)+'%',animationDuration:(14+Math.random()*16)+'s',animationDelay:(-Math.random()*25)+'s'});
-    s.style.setProperty('--dx',(Math.random()*80-40)+'px');lw.appendChild(s);}
+  // atmosphere particles: warm lanterns or twinkling stars
+  gals.forEach(o=>{ const fx=o.g.dataset.fx, lw=o.g.querySelector('.lanterns'); if(!fx||!lw||reduce) return;
+    for(let i=0;i<(fx==='stars'?40:16);i++){const s=document.createElement('span');
+      if(fx==='stars'){s.className='star';const z=1+Math.random()*2.2;Object.assign(s.style,{width:z+'px',height:z+'px',left:Math.random()*100+'%',top:Math.random()*55+'%',animationDuration:(2+Math.random()*4)+'s',animationDelay:(-Math.random()*6)+'s'});}
+      else{s.className='lantern';const z=4+Math.random()*10;Object.assign(s.style,{width:z+'px',height:z+'px',left:Math.random()*100+'%',bottom:(-5-Math.random()*10)+'%',animationDuration:(14+Math.random()*16)+'s',animationDelay:(-Math.random()*25)+'s'});s.style.setProperty('--dx',(Math.random()*80-40)+'px');}
+      lw.appendChild(s);} });
+  addEventListener('load',()=>{sizeGalleries();updGallery();});
 
   /* ── Rising sun on the summit plate ── */
   const progEls=[...document.querySelectorAll('[data-progress]')];
@@ -869,7 +968,7 @@ footer p{margin:22px auto 0;max-width:540px;font:300 20px/1.6 var(--sans);color:
   }
   let altT=0; function walk(){ if(altLen&&chart.classList.contains('in')){altT=(altT+.0012)%1;const q=altPath.getPointAtLength(altT*altLen);altDot.setAttribute('cx',q.x);altDot.setAttribute('cy',q.y);} if(!reduce) requestAnimationFrame(walk); }
 
-  function build(){ buildJourney(); buildFlags(); buildAlt(); updJourney(); updGallery(); updProgress(); }
+  function build(){ buildJourney(); buildFlags(); sizeGalleries(); buildAlt(); updJourney(); updGallery(); updProgress(); }
   addEventListener('resize', build);
   addEventListener('load', build);
   addEventListener('scroll', () => requestAnimationFrame(()=>{updJourney();updGallery();updProgress();}), {passive:true});
